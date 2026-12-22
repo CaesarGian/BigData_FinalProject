@@ -101,7 +101,7 @@ Struktur direktori yang direkomendasikan untuk repositori GitHub proyek ini:
 
 ## Panduan Menjalankan Proyek
 
-### Opsi 1: Menjalankan di Google Colaboratory (Direkomendasikan)
+### Opsi 1: Menjalankan di Google Colab (Direkomendasikan)
 
 Metode ini adalah cara termudah dan paling cepat karena seluruh lingkungan Java dan Python sudah tersedia di Google Colab.
 
